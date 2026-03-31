@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -14,10 +14,10 @@
   <header class="navbar" id="navbar">
     <div class="container nav-wrap">
       <a href="#home" class="brand">Iron<span>Pulse</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" id="navToggle">
         <span></span><span></span><span></span>
       </button>
-      <nav id="navMenu">
+      <nav id="navMenu" class="nav-menu" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#programs">Programs</a>
         <a href="#trainers">Trainers</a>
@@ -26,6 +26,7 @@
         <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="nav-backdrop" id="navBackdrop" aria-hidden="true" tabindex="-1"></button>
     </div>
   </header>
 
@@ -65,10 +66,6 @@
         <div class="stat-card reveal delay-1">
           <h3 class="counter" data-target="10">0</h3>
           <p>Expert Trainers</p>
-        </div>
-        <div class="stat-card reveal delay-2">
-          <h3 class="counter" data-target="25">0</h3>
-          <p>Weekly Classes</p>
         </div>
       </div>
       <a class="scroll-cue" href="#about" aria-label="Scroll to About">Scroll</a>
@@ -131,30 +128,30 @@
         <h2 class="section-title reveal delay-1">Meet the Coaches</h2>
         <div class="grid trainer-grid">
           <article class="trainer reveal">
-            <img src="https://images.unsplash.com/photo-1599058918144-1ffabb6ab9a0?auto=format&fit=crop&w=700&q=80" alt="Trainer Marcus Steele" />
+            <img src="https://images.unsplash.com/photo-1599058918144-1ffabb6ab9a0?auto=format&fit=crop&w=700&q=80" alt="Trainer Arjun Mehta" />
             <div>
-              <h3>Marcus Steele</h3>
+              <h3>Arjun Mehta</h3>
               <p>Strength & Hypertrophy Specialist</p>
             </div>
           </article>
           <article class="trainer reveal delay-1">
-            <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=700&q=80" alt="Trainer Alina Cruz" />
+            <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=700&q=80" alt="Trainer Ananya Rao" />
             <div>
-              <h3>Alina Cruz</h3>
+              <h3>Ananya Rao</h3>
               <p>HIIT & Fat Loss Coach</p>
             </div>
           </article>
           <article class="trainer reveal delay-2">
-            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=700&q=80" alt="Trainer Ethan Ross" />
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=700&q=80" alt="Trainer Rohan Kapoor" />
             <div>
-              <h3>Ethan Ross</h3>
+              <h3>Neha Verma</h3>
               <p>Mobility & Functional Training</p>
             </div>
           </article>
           <article class="trainer reveal delay-3">
-            <img src="https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=700&q=80" alt="Trainer Maya Reed" />
+            <img src="https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=700&q=80" alt="Trainer Neha Verma" />
             <div>
-              <h3>Maya Reed</h3>
+              <h3>Rohan Kapoor</h3>
               <p>Performance & Conditioning</p>
             </div>
           </article>
